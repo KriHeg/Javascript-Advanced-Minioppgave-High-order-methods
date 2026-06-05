@@ -7,11 +7,11 @@ const products = [
   { name: "T-shirt", price: 50, category: "clothing" },
   { name: "Sneakers", price: 300, category: "clothing" },
 ];
-/*Finner og hviser produkter som koster mindre enn 200*/
+/*Finner og viser produkter som koster mindre enn 200*/
 const productsUnder200 = products.filter(function (product) {
   return product.price < 200;
 });
-/* Hviser en liste over navnene til alle produktene */
+/* Viser en liste over navnene til alle produktene */
 const productNames = products.map(function (product) {
   return product.name;
 });
@@ -19,7 +19,7 @@ const productNames = products.map(function (product) {
 const electronicProducts = products.filter(function (product) {
   return product.category === "electronics";
 });
-/* Hviser navnet til produkter med kategori "electronics"*/
+/* Viser navnet til produkter med kategori "electronics"*/
 const electronicProductNames = electronicProducts.map(function (product) {
   return product.name;
 });
